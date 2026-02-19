@@ -1,0 +1,45 @@
+export const COLORS = {
+  primary: '#E8731A',
+  primaryDark: '#C45F10',
+  primaryLight: '#F5A623',
+  background: '#1A1208',
+  surface: '#2A1F10',
+  surfaceLight: '#3A2E1A',
+  card: '#2A1F10',
+  cardLight: '#352818',
+  text: '#FFFFFF',
+  textSecondary: '#B0A898',
+  textMuted: '#7A7068',
+  border: '#3A2E1A',
+  success: '#4CAF50',
+  error: '#F44336',
+  star: '#FFB800',
+  online: '#4CAF50',
+  inputBg: '#2A1F10',
+  overlay: 'rgba(0, 0, 0, 0.5)',
+};
+
+export const FONTS = {
+  bold: { fontWeight: '700' },
+  semiBold: { fontWeight: '600' },
+  medium: { fontWeight: '500' },
+  regular: { fontWeight: '400' },
+};
+
+export const SIZES = {
+  xs: 10,
+  sm: 12,
+  md: 14,
+  base: 16,
+  lg: 18,
+  xl: 20,
+  xxl: 24,
+  xxxl: 30,
+  title: 36,
+  borderRadius: 12,
+  borderRadiusLg: 16,
+  borderRadiusXl: 24,
+  padding: 16,
+  paddingLg: 20,
+  paddingXl: 24,
+};
